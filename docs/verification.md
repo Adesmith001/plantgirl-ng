@@ -9,3 +9,6 @@ Isolated local Lighthouse mobile audit: performance 89, accessibility 100. The p
 Browser test prerequisite: Python Playwright and Microsoft Edge at the path in scripts/browser-check.py. Run python scripts/browser-check.py while npm start serves port 3000.
 
 Not verified without client setup: actual email inbox delivery, mobile/desktop WhatsApp app handoff, production rate limiting, domain/DNS, final business content and regulatory approval. README.md contains launch configuration and rollback instructions.
+
+
+Latest layout changes: rounded product image and details cards with existing cart/guidance actions; no discounts, ratings or wishlist. All 12 sample products have prices; published workbook rows without prices are rejected. Prices remain illustrative and require client approval. Product back arrow precedes breadcrumbs; article back arrow precedes the shared hero image. Homepage stories scroll horizontally; /learn uses a compact vertical grid. Homepage green overlay removed. Eight automated tests and the latest-comments browser checks passed at 390, 522 and 1440px.

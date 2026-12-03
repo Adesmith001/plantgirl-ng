@@ -1,21 +1,19 @@
 import { Suspense } from "react";
 import { Catalogue } from "@/components/catalogue";
 export const metadata = {
-  title: "Our products",
+  title: "Shop",
+  description:
+    "Explore herbal apothecary, skin and body, haircare, aromatherapy, supplements and gardening.",
   alternates: { canonical: "/products" },
 };
 export default function Page() {
   return (
     <section className="section">
       <div className="page-intro">
-        <span className="eyebrow">THE EVERYDAY COLLECTION</span>
-        <h1>Care for your daily rituals.</h1>
-        <p>
-          Explore our sample catalogue. Find your essentials, then ask us about
-          the details.
-        </p>
+        <h1>Shop</h1>
+        <p>Browse plant-based care, herbs and gardening supplies.</p>
       </div>
-      <Suspense fallback={<p>Loading catalogue…</p>}>
+      <Suspense fallback={<p>Loading collection…</p>}>
         <Catalogue />
       </Suspense>
     </section>

@@ -1,26 +1,33 @@
 import Link from "next/link";
-export const metadata = { title: "about", alternates: { canonical: "/about" } };
+export const metadata = {
+  title: "About Us",
+  description: "Plants, personal care, gardening and learning at PLANTGIRLNG.",
+  alternates: { canonical: "/about" },
+};
 export default function Page() {
   return (
     <section className="section prose">
-      <span className="eyebrow">PLANTGIRL</span>
-      <h1>Care with a human touch.</h1>
+      <h1>About PLANTGIRLNG</h1>
       <p>
-        plantgirl is a temporary identity for this demonstration. This
-        space will introduce the pharmacist, her background, verified
-        qualifications and approach to care before launch.
+        PLANTGIRLNG brings together natural wellbeing, skin and body care,
+        haircare, herbs, aromatherapy, supplements and gardening.
       </p>
       <p>
-        Our intention is simple: make everyday essentials easy to explore and
-        create a welcoming place to ask for professional guidance. No
-        credentials or licence details have been invented for this preview.
+        We want to make it easier to find products, learn about plants and ask
+        questions. Our approach draws on traditional botanical knowledge
+        alongside modern research and professional guidance.
+      </p>
+      <p>
+        You can browse the shop, read our stories or request a wellness
+        consultation. Whether you are choosing a product or growing your first
+        plant, there is room to start small.
       </p>
       <div className="actions">
-        <Link href="/consultation" className="button">
-          Request a consultation
+        <Link className="button" href="/products">
+          Shop
         </Link>
-        <Link href="/products" className="text-link">
-          Explore products
+        <Link className="text-link" href="/learn">
+          Learn & Explore
         </Link>
       </div>
     </section>

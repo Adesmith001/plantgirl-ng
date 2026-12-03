@@ -61,6 +61,8 @@ export function validateRows(rows: Record<string, unknown>[]) {
       if (rel.startsWith("..") || isAbsolute(rel) || !existsSync(target))
         errors.push("Row " + (i + 2) + ": missing or invalid image " + image);
     }
+    if (p.published && p.price === null)
+      errors.push("Row " + (i + 2) + ": published products require a price.");
     if (p.published) output.push(p);
   }
   if (errors.length) throw Error(errors.join("\n"));

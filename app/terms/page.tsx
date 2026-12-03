@@ -3,19 +3,20 @@ export const metadata = { title: "terms", alternates: { canonical: "/terms" } };
 export default function Page() {
   return (
     <section className="section prose">
-      <span className="eyebrow">PLANTGIRL</span>
+      <span className="eyebrow">PLANTGIRLNG</span>
       <h1>A few things to know.</h1>
       <p>
         This sample catalogue uses illustrative products, images and prices.
-        Nothing here constitutes medical advice. Consult the pharmacist and read
-        manufacturer information for suitability and precautions.
+        Nothing here constitutes medical advice. Consult our wellness
+        professional and read manufacturer information for suitability and
+        precautions.
       </p>
       <p>
         A cart selection is not a purchase, stock reservation or confirmed
-        order. The pharmacist confirms final pricing, availability and
-        fulfilment. Consultation times are preferences. Medicines and restricted
-        healthcare products cannot be sent through WhatsApp checkout. Production
-        business details and terms must be approved before launch.
+        order. Our wellness professional confirms final pricing, availability
+        and fulfilment. Consultation times are preferences. Medicines and
+        restricted healthcare products cannot be sent through WhatsApp checkout.
+        Production business details and terms must be approved before launch.
       </p>
       <div className="actions">
         <Link href="/consultation" className="button">

@@ -2,23 +2,29 @@
 import Link from "next/link";
 import { ProductImage } from "./product-image";
 import { useState } from "react";
-import { ShoppingCart, Check } from "lucide-react";
+import { ShoppingCart, Check, MessageCircle } from "lucide-react";
 import { Product, money, canOrder } from "@/lib/catalogue";
 import { useCart } from "./cart-provider";
 export function AddButton({
   product: p,
   chooseQuantity = false,
+  iconOnly = false,
 }: {
   product: Product;
   chooseQuantity?: boolean;
+  iconOnly?: boolean;
 }) {
   const [quantity, setQuantity] = useState(1);
-  const { items, set, ready } = useCart(),
+  const { add, ready } = useCart(),
     [added, setAdded] = useState(false);
   if (!canOrder(p))
     return (
-      <Link className="text-link" href="/contact">
-        Contact pharmacy
+      <Link
+        className={iconOnly ? "guidance-icon" : "text-link"}
+        href="/contact"
+        aria-label={"Ask for guidance about " + p.name}
+      >
+        {iconOnly ? <MessageCircle size={20} /> : "Ask for guidance"}
       </Link>
     );
   return (
@@ -47,20 +53,25 @@ export function AddButton({
         </div>
       )}
       <button
-        className={chooseQuantity ? "button" : "add-button"}
+        className={
+          chooseQuantity
+            ? "button"
+            : iconOnly
+            ? "add-button icon-only"
+            : "add-button"
+        }
         disabled={!ready}
         aria-label={"Add " + p.name + " to cart"}
         onClick={() => {
-          set(
-            p.id,
-            (items.find((x) => x.id === p.id)?.quantity || 0) + quantity
-          );
+          if (!add(p.id, quantity)) return;
           setAdded(true);
           setTimeout(() => setAdded(false), 1500);
         }}
       >
         {added ? <Check size={18} /> : <ShoppingCart size={16} />}
-        {added ? " Added" : chooseQuantity ? " Add to bag" : " Add to cart"}
+        <span className="button-label">
+          {added ? " Added" : chooseQuantity ? " Add to bag" : " Add to cart"}
+        </span>
       </button>
     </>
   );
@@ -68,20 +79,25 @@ export function AddButton({
 export function ProductCard({ product: p }: { product: Product }) {
   return (
     <article className="product-card">
-      <Link href={"/products/" + p.slug} className="product-image">
-        <ProductImage product={p} />
-        <span className="sample-tag">Sample product</span>
-      </Link>
-      <div className="product-info">
-        <div className="product-meta">
-          <span>{p.category}</span>
-          <span>{p.price == null ? "Price on enquiry" : money(p.price)}</span>
+      <div className="product-image">
+        <Link href={"/products/" + p.slug} className="product-photo-link">
+          <ProductImage product={p} />
+        </Link>
+        <span className="product-category">{p.category}</span>
+        <span className="sample-tag">Sample</span>
+        <div className="product-card-action">
+          <AddButton product={p} iconOnly />
         </div>
-        <h3>
-          <Link href={"/products/" + p.slug}>{p.name}</Link>
-        </h3>
-        <div className="product-bottom">
-          <AddButton product={p} />
+      </div>
+      <div className="product-info">
+        <span className="product-size">{p.size}</span>
+        <div className="product-title-price">
+          <h3>
+            <Link href={"/products/" + p.slug}>{p.name}</Link>
+          </h3>
+          <span className="product-price">
+            {p.price == null ? "Price on enquiry" : money(p.price)}
+          </span>
         </div>
       </div>
     </article>

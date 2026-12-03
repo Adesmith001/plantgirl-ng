@@ -12,7 +12,7 @@ export function ProductImage({
   return (
     <span className={"catalogue-photo" + (sample ? " photo-sheet" : "")}>
       <Image
-        src={sample ? "/images/plantgirl-products.webp" : p.images[0]}
+        src={sample ? "/images/plantgirl-botanical-products.webp" : p.images[0]}
         alt={p.name + (sample ? ", sample product photograph" : "")}
         width={sample ? 1600 : 600}
         height={sample ? 1200 : 700}

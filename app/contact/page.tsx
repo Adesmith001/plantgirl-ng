@@ -7,7 +7,7 @@ export const metadata = {
 export default function Page() {
   return (
     <section className="section prose">
-      <span className="eyebrow">PLANTGIRL</span>
+      <span className="eyebrow">PLANTGIRLNG</span>
       <h1>Let’s start a conversation.</h1>
       <p>
         Verified contact details, address, opening hours and social profiles
@@ -16,7 +16,7 @@ export default function Page() {
       <p>
         Explore the sample collection or see how consultation requests will
         work. Product availability, pricing, collection and delivery
-        arrangements are confirmed directly by the pharmacy.
+        arrangements are confirmed directly by PLANTGIRLNG.
       </p>
       <dl>
         {site.contact.email && (

@@ -103,12 +103,12 @@ export function CartView({ checkout = false }: { checkout?: boolean }) {
           </div>
           <div className="cart-sidebar">
             <aside className="cart-reassurance">
-              <h2>A little care at every step</h2>
+              <h2>Before you checkout</h2>
               <div>
                 <ShieldCheck size={25} />
                 <p>
-                  The pharmacy confirms availability, final prices and
-                  fulfilment with you before any purchase.
+                  PLANTGIRLNG confirms availability, final prices and fulfilment
+                  with you before any purchase.
                 </p>
               </div>
             </aside>
@@ -153,7 +153,7 @@ export function CartView({ checkout = false }: { checkout?: boolean }) {
                   </a>
                 ) : (
                   <p className="alert">
-                    WhatsApp ordering will be available when the pharmacy’s
+                    WhatsApp ordering will be available when PLANTGIRLNG’s
                     number is configured.
                   </p>
                 )

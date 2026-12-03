@@ -28,7 +28,7 @@ test("partial totals and WhatsApp messages are accurate", () => {
   assert.deepEqual(
     totals([
       { id: "P001", quantity: 2 },
-      { id: "P009", quantity: 1 },
+      { id: "missing", quantity: 1 },
     ]),
     { sum: 17000, complete: false }
   );
@@ -44,7 +44,7 @@ test("partial totals and WhatsApp messages are accurate", () => {
     message,
     /https:\/\/example.com\/products\/daily-moisture-lotion/
   );
-  assert.doesNotMatch(message, /Paracetamol/);
+  assert.doesNotMatch(message, /Botanical infusion/);
   assert.throws(() => whatsappMessage([], "https://example.com"));
   assert.equal(decodeURIComponent(encodeURIComponent(message)), message);
 });
@@ -87,4 +87,20 @@ test("consultations reject past dates, invalid dates, missing consent and spam",
       consultationSchema.safeParse({ ...input, ...change }).success,
       false
     );
+});
+
+test("every published product has a price", () => {
+  for (const p of products.filter((p) => p.published))
+    assert.ok(typeof p.price === "number" && p.price >= 0);
+});
+
+test("published imports require a price", () => {
+  assert.throws(
+    () => validateRows([{ ...products[0], price: null }]),
+    /require a price/
+  );
+  assert.equal(
+    validateRows([{ ...products[0], published: false, price: null }]).length,
+    0
+  );
 });

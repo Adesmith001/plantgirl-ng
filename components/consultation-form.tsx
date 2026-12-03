@@ -51,7 +51,7 @@ export function ConsultationForm() {
         );
       setSuccess(true);
       setMessage(
-        "Your consultation request has been sent. The pharmacist will contact you to confirm your appointment."
+        "Your consultation request has been sent. Our wellness professional will contact you to confirm your appointment."
       );
     } catch (err) {
       setMessage(
@@ -154,7 +154,7 @@ export function ConsultationForm() {
       ) : (
         <p className="alert consultation-setup-notice">
           This sample form is not connected yet. Online requests will open once
-          the pharmacy’s email and verification services are configured.
+          PLANTGIRLNG’s email and verification services are configured.
         </p>
       )}
       <p role="alert">{message}</p>

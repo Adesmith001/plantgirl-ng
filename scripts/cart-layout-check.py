@@ -33,8 +33,8 @@ with sync_playwright() as p:
   page.goto('http://localhost:3000/cart',wait_until='networkidle')
  page.evaluate("localStorage.setItem('pharmacy-cart',JSON.stringify([{id:'P001',quantity:1},{id:'P009',quantity:1}]))")
  page.reload(wait_until='networkidle')
- assert page.get_by_text('Known total',exact=True).is_visible()
- assert page.get_by_text('Some products are unpriced.',exact=False).is_visible()
+ assert page.get_by_text('Estimated total',exact=True).is_visible()
+ assert page.locator('.cart-summary-total strong').inner_text()=='₦16,000'
  page.get_by_role('button',name='Clear bag',exact=True).click()
  assert page.get_by_role('heading',name='Your bag is waiting for a little care.').is_visible()
  assert not errors,errors

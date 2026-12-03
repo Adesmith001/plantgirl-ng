@@ -1,6 +1,6 @@
-# plantgirl
+# PLANTGIRLNG
 
-A Next.js sample pharmacy catalogue, browser-local bag, eligible retail WhatsApp handoff, and server-side consultation email flow.
+A Next.js botanical wellness and lifestyle catalogue, browser-local bag, eligible retail WhatsApp handoff, and server-side consultation email flow.
 
 ## Run locally
 
@@ -14,7 +14,7 @@ npm run build
 
 ## Catalogue updates
 
-The example workbook is catalogue/products.example.xlsx. Its first sheet uses the fields in data/products.json. Booleans must be Excel TRUE/FALSE cells, price a number or blank, and images pipe-separated paths under /products/. Place matching files in public/products. Each size is a separate row. Stable IDs and slugs preserve carts and links. Classifications are retail, medicine or healthcare; restricted entries must have whatsappEligible FALSE. Published FALSE rows are omitted.
+The example workbook is catalogue/products.example.xlsx. Its first sheet uses the fields in data/products.json. Booleans must be Excel TRUE/FALSE cells, price a non-negative number (required for published products), and images pipe-separated paths under /products/. Place matching files in public/products. Each size is a separate row. Stable IDs and slugs preserve carts and links. Classifications are retail, medicine or healthcare; restricted entries must have whatsappEligible FALSE. Published FALSE rows are omitted.
 
 Run npm run import:products -- catalogue/products.example.xlsx. Errors identify rows and leave the previous JSON untouched. Review the preview, run checks, then redeploy. Excel does not sync automatically. Never put workbooks in public/.
 
@@ -33,3 +33,5 @@ Vercel Git previews allow review before promotion; retain a last known good depl
 ## Launch verification still requiring client setup
 
 Real catalogue and credentials, production domain and verified sender, firewall rule, actual email delivery, WhatsApp app handoff, pharmacist content approval and final privacy/terms.
+
+The client-approved brand direction is botanical wellness and living. The six shop ranges are in lib/brand.ts, introductory Learn & Explore stories in lib/learn.ts. Edit the static content and redeploy; there is no CMS. See docs/design-assets.md for image provenance and brand notes.

@@ -10,16 +10,18 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "plantgirl | Care for your everyday",
-    template: "%s | plantgirl",
+    default: "PLANTGIRLNG | Botanical wellness & living",
+    template: "%s | PLANTGIRLNG",
   },
-  description: "Thoughtful care for your everyday wellbeing.",
+  description:
+    "Shop natural care and gardening supplies, learn about plants, and book a wellness consultation.",
   robots: site.demo
     ? { index: false, follow: false }
     : { index: true, follow: true },
   openGraph: {
     title: site.name,
-    description: "Thoughtful care for your everyday wellbeing.",
+    description:
+      "Shop natural care and gardening supplies, learn about plants, and book a wellness consultation.",
     type: "website",
   },
 };
@@ -37,19 +39,20 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <div>
               <Link href="/" className="footer-brand">
                 {site.wordmark}
-                <span>PHARMACY & WELLNESS</span>
+                <span>{site.tagline}</span>
               </Link>
-              <p>Thoughtful care. Everyday wellbeing.</p>
+              <p>Plants, care and everyday life.</p>
               <small>
-                A sample pharmacy website. Final business details coming before
-                launch.
+                A preview of our botanical world. The full collection is coming
+                before launch.
               </small>
             </div>
             <div>
               <h3>Explore</h3>
-              <Link href="/products">Our products</Link>
-              <Link href="/about">Our story</Link>
-              <Link href="/consultation">Consultations</Link>
+              <Link href="/products">Shop the collection</Link>
+              <Link href="/about">About Us</Link>
+              <Link href="/learn">Learn & Explore</Link>
+              <Link href="/consultation">Wellness Consultations</Link>
             </div>
             <div>
               <h3>Here to help</h3>
@@ -58,11 +61,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               <Link href="/terms">Terms & conditions</Link>
             </div>
             <div className="footer-note">
-              Your wellbeing,
-              <br />a little more personal.
+              PLANTGIRLNG
+              <br />
             </div>
             <div className="copyright">
-              © {new Date().getFullYear()} plantgirl · Demonstration website
+              © {new Date().getFullYear()} {site.name} · Demonstration website
             </div>
           </footer>
         </CartProvider>

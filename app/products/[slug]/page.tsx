@@ -1,3 +1,4 @@
+import { ArrowLeft } from "lucide-react";
 import { ProductImage } from "@/components/product-image";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -29,9 +30,18 @@ export default async function Page({
   if (!p) notFound();
   return (
     <section className="section">
-      <div className="breadcrumbs">
-        <Link href="/">Home</Link> / <Link href="/products">Products</Link> /{" "}
-        {p.name}
+      <div className="product-breadcrumb-row">
+        <Link
+          href="/products"
+          className="back-arrow"
+          aria-label="Back to the collection"
+        >
+          <ArrowLeft size={22} />
+        </Link>
+        <div className="breadcrumbs">
+          <Link href="/">Home</Link> / <Link href="/products">Products</Link> /{" "}
+          {p.name}
+        </div>
       </div>
       <div className="product-detail">
         <div>
@@ -56,9 +66,6 @@ export default async function Page({
           <hr />
           <h3>Good to know</h3>
           <p>{p.warnings}</p>
-          <Link className="text-link" href="/products">
-            Back to the collection
-          </Link>
         </div>
       </div>
       <h2>You may also like</h2>

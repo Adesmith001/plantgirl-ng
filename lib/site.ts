@@ -1,7 +1,7 @@
 export const site = {
-  name: "plantgirl",
-  wordmark: "plantgirl",
-  tagline: "PHARMACY & WELLNESS",
+  name: "PLANTGIRLNG",
+  wordmark: "plantgirlng",
+  tagline: "BOTANICAL WELLNESS & LIVING",
   timezone: "Africa/Lagos",
   consultationFormats: ["virtual", "in-person"] as const,
   contact: { email: "", phone: "", address: "", hours: "" },

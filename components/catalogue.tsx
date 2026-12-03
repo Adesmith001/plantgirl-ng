@@ -61,6 +61,7 @@ export function Catalogue() {
         <label>
           Category
           <select
+            aria-label="Category"
             value={category}
             onChange={(e) => update("category", e.target.value)}
           >
@@ -72,7 +73,7 @@ export function Catalogue() {
         </label>
         <label>
           Sort by
-          <select value={sort} onChange={(e) => update("sort", e.target.value)}>
+          <select aria-label="Sort by" value={sort} onChange={(e) => update("sort", e.target.value)}>
             <option value="name">Name A–Z</option>
             <option value="price-asc">Price: low to high</option>
             <option value="price-desc">Price: high to low</option>
@@ -90,7 +91,7 @@ export function Catalogue() {
         </button>
       </form>
       <p className="results" aria-live="polite">
-        {filtered.length} products · Availability confirmed by the pharmacy
+        {filtered.length} products · Availability confirmed by PLANTGIRLNG
       </p>
       {filtered.length ? (
         <div className="product-grid">

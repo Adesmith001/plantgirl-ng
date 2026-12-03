@@ -6,7 +6,7 @@ export const metadata = {
 export default function Page() {
   return (
     <section className="section prose">
-      <span className="eyebrow">PLANTGIRL</span>
+      <span className="eyebrow">PLANTGIRLNG</span>
       <h1>Your privacy matters.</h1>
       <p>
         This sample site stores product IDs and quantities in your browser to
@@ -16,11 +16,12 @@ export default function Page() {
       </p>
       <p>
         When configured, consultation requests send your name, email, phone
-        number, preferred appointment time and format to the pharmacist through
-        Resend. Cloudflare Turnstile handles spam verification and Vercel hosts
-        the service. No application database stores requests. The production
-        policy must identify the pharmacy, privacy contact, provider
-        arrangements, retention periods and applicable rights before launch.
+        number, preferred appointment time and format to our wellness
+        professional through Resend. Cloudflare Turnstile handles spam
+        verification and Vercel hosts the service. No application database
+        stores requests. The production policy must identify PLANTGIRLNG,
+        privacy contact, provider arrangements, retention periods and applicable
+        rights before launch.
       </p>
       <div className="actions">
         <Link href="/consultation" className="button">
