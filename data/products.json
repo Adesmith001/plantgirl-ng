@@ -1,0 +1,218 @@
+[
+  {
+    "id": "P001",
+    "slug": "daily-moisture-lotion",
+    "name": "Daily moisture lotion",
+    "brand": "Sample collection",
+    "category": "Personal care",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": 8500,
+    "size": "250 ml",
+    "images": [
+      "/products/daily-moisture-lotion.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": true,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "P002",
+    "slug": "gentle-face-cleanser",
+    "name": "Gentle face cleanser",
+    "brand": "Sample collection",
+    "category": "Skincare",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": 12000,
+    "size": "150 ml",
+    "images": [
+      "/products/gentle-face-cleanser.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": true,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "P003",
+    "slug": "nourishing-body-wash",
+    "name": "Nourishing body wash",
+    "brand": "Sample collection",
+    "category": "Personal care",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": 9800,
+    "size": "300 ml",
+    "images": [
+      "/products/nourishing-body-wash.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": true,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "P004",
+    "slug": "mineral-sunscreen",
+    "name": "Mineral sunscreen",
+    "brand": "Sample collection",
+    "category": "Skincare",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": 16500,
+    "size": "50 ml",
+    "images": [
+      "/products/mineral-sunscreen.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": true,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "P005",
+    "slug": "softening-hand-cream",
+    "name": "Softening hand cream",
+    "brand": "Sample collection",
+    "category": "Personal care",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": 5500,
+    "size": "75 ml",
+    "images": [
+      "/products/softening-hand-cream.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "P006",
+    "slug": "hydrating-face-serum",
+    "name": "Hydrating face serum",
+    "brand": "Sample collection",
+    "category": "Skincare",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": 19000,
+    "size": "30 ml",
+    "images": [
+      "/products/hydrating-face-serum.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "P007",
+    "slug": "everyday-shampoo",
+    "name": "Everyday shampoo",
+    "brand": "Sample collection",
+    "category": "Haircare",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": 11000,
+    "size": "250 ml",
+    "images": [
+      "/products/everyday-shampoo.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "P008",
+    "slug": "conditioning-hair-mask",
+    "name": "Conditioning hair mask",
+    "brand": "Sample collection",
+    "category": "Haircare",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": 13500,
+    "size": "200 ml",
+    "images": [
+      "/products/conditioning-hair-mask.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "P009",
+    "slug": "calming-bath-soak",
+    "name": "Calming bath soak",
+    "brand": "Sample collection",
+    "category": "Personal care",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": null,
+    "size": "400 g",
+    "images": [
+      "/products/calming-bath-soak.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "P010",
+    "slug": "paracetamol-sample",
+    "name": "Paracetamol sample",
+    "brand": "Sample collection",
+    "category": "Medicines",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": null,
+    "size": "Sample pack",
+    "images": [
+      "/products/paracetamol-sample.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": false,
+    "published": true,
+    "classification": "medicine",
+    "whatsappEligible": false
+  },
+  {
+    "id": "P011",
+    "slug": "thermometer-sample",
+    "name": "Thermometer sample",
+    "brand": "Sample collection",
+    "category": "Healthcare",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": null,
+    "size": "One device",
+    "images": [
+      "/products/thermometer-sample.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": false,
+    "published": true,
+    "classification": "healthcare",
+    "whatsappEligible": false
+  },
+  {
+    "id": "P012",
+    "slug": "prescription-medicine-sample",
+    "name": "Prescription medicine sample",
+    "brand": "Sample collection",
+    "category": "Medicines",
+    "description": "A sample catalogue entry. Actual ingredients, manufacturer information and suitability will be supplied and reviewed by the pharmacist before launch.",
+    "price": null,
+    "size": "Sample pack",
+    "images": [
+      "/products/prescription-medicine-sample.svg"
+    ],
+    "warnings": "Sample information only. Read the manufacturer label and consult the pharmacist for guidance.",
+    "featured": false,
+    "published": true,
+    "classification": "medicine",
+    "whatsappEligible": false
+  }
+]
