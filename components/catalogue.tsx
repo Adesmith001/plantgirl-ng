@@ -7,8 +7,10 @@ export function Catalogue() {
   const params = useSearchParams(),
     router = useRouter();
   const q = params.get("q") || "",
-    category = params.get("category") || "",
+    requestedCategory = params.get("category") || "",
     sort = params.get("sort") || "name";
+  const categories = [...new Set(products.filter((p) => p.published).map((p) => p.category))];
+  const category = categories.includes(requestedCategory) ? requestedCategory : "";
   const [search, setSearch] = useState(q);
   useEffect(() => setSearch(q), [q]);
   function update(key: string, value: string) {
@@ -66,7 +68,7 @@ export function Catalogue() {
             onChange={(e) => update("category", e.target.value)}
           >
             <option value="">All categories</option>
-            {[...new Set(products.map((p) => p.category))].map((c) => (
+            {categories.map((c) => (
               <option key={c}>{c}</option>
             ))}
           </select>

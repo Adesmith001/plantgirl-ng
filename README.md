@@ -12,7 +12,7 @@ Checks: npm test, npm run typecheck, npm run build. For browser checks, run pyth
 
 Edit data/products.json directly. It contains the client's 34 supplied products and prices in NGN. IDs use a PG prefix so old sample selections are not mistaken for real products. Keep IDs and slugs stable when updating products. Products are grouped into teas, herbs, seeds, essential oils and body care, within the existing shop categories.
 
-Images are empty until the real photographs arrive. Place photos in public/images/products/ and add their public paths, such as /images/products/golden-zing.webp, to each product's images array. The shop, product page and cart then use the photo automatically. Do not substitute generated product images for the actual product.
+Product photos supplied so far are stored in public/images/products/ and matched to their catalogue entries in data/products.json. Add a product image only when it clearly shows that product; leave images empty until a matching photo is available. Do not substitute generated product images for the actual product.
 
 Only client-supplied sizes are shown: 100g for herbs and seeds, 10ml for essential oils. Other pack sizes, ingredients, preparation instructions and product warnings have not been invented. All listed products can be sent in a WhatsApp order request. A pharmacist reviews the request and confirms suitability, availability, pricing and fulfilment before dispatch.
 

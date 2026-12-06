@@ -58,8 +58,6 @@ export function whatsappMessage(items: CartItem[]) {
     safe
       .map((x, i) => {
         const p = products.find((p) => p.id === x.id)!;
-        if (p.price == null)
-          throw Error("A selected product is missing its price.");
         return (
           i +
           1 +
@@ -69,14 +67,16 @@ export function whatsappMessage(items: CartItem[]) {
           "\nQuantity: " +
           x.quantity +
           "\nPrice: " +
-          money(p.price) +
+          (p.price == null ? "To be confirmed" : money(p.price)) +
           "\nSubtotal: " +
-          money(p.price * x.quantity)
+          (p.price == null ? "To be confirmed" : money(p.price * x.quantity))
         );
       })
       .join("\n\n") +
     "\n\nTotal: " +
-    money(totals(safe).sum) +
+    (totals(safe).complete
+      ? money(totals(safe).sum)
+      : "To be confirmed; one or more items are unpriced") +
     "\n\nPlease confirm availability and delivery or pickup options. Thank you."
   );
 }
