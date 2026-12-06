@@ -84,13 +84,13 @@ export function ProductCard({ product: p }: { product: Product }) {
           <ProductImage product={p} />
         </Link>
         <span className="product-category">{p.category}</span>
-        <span className="sample-tag">Sample</span>
+
         <div className="product-card-action">
           <AddButton product={p} iconOnly />
         </div>
       </div>
       <div className="product-info">
-        <span className="product-size">{p.size}</span>
+        {p.size && <span className="product-size">{p.size}</span>}
         <div className="product-title-price">
           <h3>
             <Link href={"/products/" + p.slug}>{p.name}</Link>

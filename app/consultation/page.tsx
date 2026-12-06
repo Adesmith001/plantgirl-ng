@@ -18,10 +18,11 @@ export default function Page() {
           <h2>How it works</h2>
           <p>1. Tell us how to reach you.</p>
           <p>2. Choose your preferred format and time.</p>
-          <p>3. Wait for our wellness professional to confirm.</p>
+          <p>3. Review the email that opens and click Send.</p>
           <p className="fine">
-            Appointment preferences use Africa/Lagos time. Fees, location and
-            meeting details will be confirmed directly.
+            Our team will reply to confirm. Appointment preferences use
+            Africa/Lagos time. Fees, location and meeting details will be
+            confirmed directly.
           </p>
         </aside>
         <ConsultationForm />

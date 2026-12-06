@@ -1,78 +1,40 @@
 "use client";
 import { site } from "@/lib/site";
-import Script from "next/script";
 import { FormEvent, useRef, useState } from "react";
-declare global {
-  interface Window {
-    turnstile?: {
-      render: (el: HTMLElement, options: Record<string, unknown>) => string;
-      reset: (id: string) => void;
-    };
-  }
-}
+import { ZodError } from "zod";
+import { consultationEmailHref } from "@/lib/consultation";
 export function ConsultationForm() {
-  const ref = useRef<HTMLDivElement>(null),
-    widget = useRef<string | undefined>(undefined);
-  const [token, setToken] = useState(""),
-    [busy, setBusy] = useState(false),
-    [message, setMessage] = useState(""),
-    [success, setSuccess] = useState(false);
-  const key = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
-  function render() {
-    if (ref.current && window.turnstile && widget.current === undefined)
-      widget.current = window.turnstile.render(ref.current, {
-        sitekey: key,
-        action: "consultation",
-        callback: (t: string) => setToken(t),
-        "expired-callback": () => setToken(""),
-        "error-callback": () => setToken(""),
-      });
-  }
-  async function submit(e: FormEvent<HTMLFormElement>) {
+  const [message, setMessage] = useState(""),
+    [draft, setDraft] = useState("");
+  const mailLink = useRef<HTMLAnchorElement>(null);
+  function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (busy) return;
-    setBusy(true);
-    setMessage("");
-    const data = new FormData(e.currentTarget);
+    const form = new FormData(e.currentTarget);
     try {
-      const response = await fetch("/api/consultations", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...Object.fromEntries(data),
-          privacy: data.get("privacy") === "on",
-          token,
-        }),
-      });
-      const body = await response.json();
-      if (!response.ok)
-        throw new Error(
-          body.error || "Your request could not be sent. Please try again."
-        );
-      setSuccess(true);
-      setMessage(
-        "Your consultation request has been sent. Our wellness professional will contact you to confirm your appointment."
+      const href = consultationEmailHref(
+        { ...Object.fromEntries(form), privacy: form.get("privacy") === "on" },
+        site.contact.email
       );
-    } catch (err) {
+      setDraft(href);
       setMessage(
-        err instanceof Error
-          ? err.message
-          : "Connection failed. Please try again."
+        "Review the email in your mail app and click Send to finish your request."
       );
-    } finally {
-      setBusy(false);
-      setToken("");
-      if (widget.current) window.turnstile?.reset(widget.current);
+      if (mailLink.current) {
+        mailLink.current.href = href;
+        mailLink.current.click();
+      }
+    } catch (error) {
+      setDraft("");
+      setMessage(
+        error instanceof ZodError
+          ? error.issues[0].message
+          : "We could not prepare your email. Please check your details and try again."
+      );
     }
   }
-  return success ? (
-    <div className="success" role="status">
-      <h2>Thank you for reaching out.</h2>
-      <p>{message}</p>
-    </div>
-  ) : (
+  return (
     <form className="consult-form" onSubmit={submit}>
-      <h2>Let’s find a time to talk.</h2>
+      <h2>Let�s find a time to talk.</h2>
       <div className="form-grid">
         <label>
           Full name
@@ -130,12 +92,6 @@ export function ConsultationForm() {
           <input name="time" type="time" required />
         </label>
       </div>
-      <div className="honeypot" aria-hidden="true">
-        <label>
-          Website
-          <input name="website" tabIndex={-1} autoComplete="off" />
-        </label>
-      </div>
       <label className="checkbox">
         <input name="privacy" type="checkbox" required />
         <span>
@@ -143,27 +99,30 @@ export function ConsultationForm() {
           be contacted about this request.
         </span>
       </label>
-      {key ? (
-        <>
-          <Script
-            src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
-            onReady={render}
-          />
-          <div ref={ref} />
-        </>
-      ) : (
-        <p className="alert consultation-setup-notice">
-          This sample form is not connected yet. Online requests will open once
-          PLANTGIRLNG’s email and verification services are configured.
-        </p>
-      )}
-      <p role="alert">{message}</p>
-      <button className="button" disabled={busy || !token}>
-        {busy ? "Sending request…" : "Request a consultation"}
+
+      <p role="status" aria-live="polite">
+        {message}
+      </p>
+      <button className="button" type="submit">
+        Request a consultation
       </button>
       <p className="fine">
-        Please do not send medical records, symptoms or prescriptions through
-        this form.
+        This opens your email app with your details filled in. Review the email
+        and click Send yourself.
+      </p>
+      {draft && (
+        <p className="fine">
+          Email did not open?{" "}
+          <a className="text-link" href={draft}>
+            Open your prepared email
+          </a>
+        </p>
+      )}
+      <a ref={mailLink} hidden aria-hidden="true" tabIndex={-1}>
+        Open email draft
+      </a>
+      <p className="fine">
+        Please do not include medical records, symptoms or prescriptions.
       </p>
     </form>
   );

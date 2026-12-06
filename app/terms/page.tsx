@@ -6,17 +6,17 @@ export default function Page() {
       <span className="eyebrow">PLANTGIRLNG</span>
       <h1>A few things to know.</h1>
       <p>
-        This sample catalogue uses illustrative products, images and prices.
-        Nothing here constitutes medical advice. Consult our wellness
-        professional and read manufacturer information for suitability and
-        precautions.
+        Prices are listed in Nigerian naira. Product photos and full product
+        details will be added when available. Nothing here constitutes medical
+        advice. Consult our wellness professional and read manufacturer
+        information for suitability and precautions.
       </p>
       <p>
         A cart selection is not a purchase, stock reservation or confirmed
-        order. Our wellness professional confirms final pricing, availability
-        and fulfilment. Consultation times are preferences. Medicines and
-        restricted healthcare products cannot be sent through WhatsApp checkout.
-        Production business details and terms must be approved before launch.
+        order. A pharmacist reviews each WhatsApp order request and confirms
+        product suitability, availability, pricing and delivery or pickup before
+        dispatch. Consultation times are preferences. Production business
+        details and terms must be approved before launch.
       </p>
       <div className="actions">
         <Link href="/consultation" className="button">

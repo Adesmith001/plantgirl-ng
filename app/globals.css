@@ -1479,3 +1479,65 @@ footer p {
     font-size: 12px;
   }
 }
+
+.product-photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 100%;
+  min-height: 150px;
+  padding: 40px 15px;
+  background: var(--secondary);
+  color: var(--primary);
+  text-align: center;
+}
+.product-photo-placeholder > span {
+  font-size: 11px;
+}
+.contact-details {
+  margin: 35px 0;
+}
+.contact-details dt {
+  font-size: 12px;
+  margin-top: 23px;
+}
+.contact-details dd {
+  margin: 5px 0 0;
+}
+.contact-details a {
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.consultation-setup-notice a {
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .product-photo-placeholder {
+    padding: 35px 10px;
+  }
+  .product-photo-placeholder > span {
+    font-size: 10px;
+  }
+}
+
+.product-photo-placeholder {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  min-height: 0;
+}
+.cart-product-photo .product-photo-placeholder {
+  padding: 8px;
+  gap: 5px;
+}
+.cart-product-photo .product-photo-placeholder svg {
+  width: 22px;
+  height: 22px;
+}
+.cart-product-photo .product-photo-placeholder > span {
+  font-size: 8px;
+}

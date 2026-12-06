@@ -42,10 +42,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 <span>{site.tagline}</span>
               </Link>
               <p>Plants, care and everyday life.</p>
-              <small>
-                A preview of our botanical world. The full collection is coming
-                before launch.
-              </small>
+              <small>Product photos will be added soon.</small>
             </div>
             <div>
               <h3>Explore</h3>
@@ -56,6 +53,14 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </div>
             <div>
               <h3>Here to help</h3>
+              <a
+                href={"https://wa.me/" + site.whatsapp}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {site.contact.phone}
+              </a>
+              <a href={"mailto:" + site.contact.email}>{site.contact.email}</a>
               <Link href="/contact">Contact us</Link>
               <Link href="/privacy">Privacy policy</Link>
               <Link href="/terms">Terms & conditions</Link>
@@ -65,7 +70,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               <br />
             </div>
             <div className="copyright">
-              © {new Date().getFullYear()} {site.name} · Demonstration website
+              © {new Date().getFullYear()} {site.name}
             </div>
           </footer>
         </CartProvider>

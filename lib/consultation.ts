@@ -11,8 +11,6 @@ export const consultationSchema = z
     time: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/),
     format: z.enum(["virtual", "in-person"]),
     privacy: z.literal(true),
-    website: z.string().max(0),
-    token: z.string().min(1).max(2048),
   })
   .refine(
     (x) => {
@@ -28,3 +26,30 @@ export const consultationSchema = z
       path: ["date"],
     }
   );
+
+export function consultationEmailHref(input: unknown, recipient: string) {
+  const data = consultationSchema.parse(input);
+  const to = z.email().parse(recipient);
+  const body = [
+    "Hello, I would like to request a wellness consultation.",
+    "",
+    "Full name: " + data.name,
+    "Email address: " + data.email,
+    "Phone number: " + data.phone,
+    "Preferred date: " + data.date,
+    "Preferred time: " + data.time + " (Africa/Lagos)",
+    "Consultation format: " +
+      (data.format === "virtual" ? "Virtual" : "In person"),
+    "Privacy acknowledgement: Yes",
+    "",
+    "Please contact me to confirm the appointment. Thank you.",
+  ].join("\r\n");
+  return (
+    "mailto:" +
+    to +
+    "?subject=" +
+    encodeURIComponent("Wellness consultation request") +
+    "&body=" +
+    encodeURIComponent(body)
+  );
+}

@@ -5,6 +5,7 @@ export type Product = {
   name: string;
   brand: string;
   category: string;
+  group?: string;
   description: string;
   price: number | null;
   size: string;
@@ -17,7 +18,7 @@ export type Product = {
 };
 export const products = data as Product[];
 export const canOrder = (p: Product) =>
-  p.published && p.classification === "retail" && p.whatsappEligible;
+  p.published && p.whatsappEligible;
 export const money = (n: number) =>
   new Intl.NumberFormat("en-NG", {
     style: "currency",
@@ -49,30 +50,33 @@ export function totals(items: CartItem[]) {
   }
   return { sum, complete };
 }
-export function whatsappMessage(items: CartItem[], base: string) {
+export function whatsappMessage(items: CartItem[]) {
   const safe = reconcile(items);
   if (!safe.length) throw Error("Your cart is empty.");
   return (
-    "Hello, I would like to enquire about these products:\n\n" +
+    "Hello, I want to make an order for these products:\n\n" +
     safe
       .map((x, i) => {
         const p = products.find((p) => p.id === x.id)!;
+        if (p.price == null)
+          throw Error("A selected product is missing its price.");
         return (
           i +
           1 +
           ". " +
           p.name +
-          " (" +
-          p.size +
-          ") — Quantity: " +
+          (p.size ? " (" + p.size + ")" : "") +
+          "\nQuantity: " +
           x.quantity +
-          "\n" +
-          base +
-          "/products/" +
-          p.slug
+          "\nPrice: " +
+          money(p.price) +
+          "\nSubtotal: " +
+          money(p.price * x.quantity)
         );
       })
       .join("\n\n") +
-    "\n\nPlease confirm availability, final pricing and delivery or pickup options. Thank you."
+    "\n\nTotal: " +
+    money(totals(safe).sum) +
+    "\n\nPlease confirm availability and delivery or pickup options. Thank you."
   );
 }

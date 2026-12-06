@@ -144,7 +144,7 @@ export function CartView({ checkout = false }: { checkout?: boolean }) {
                       "https://wa.me/" +
                       site.whatsapp +
                       "?text=" +
-                      encodeURIComponent(whatsappMessage(items, site.url))
+                      encodeURIComponent(whatsappMessage(items))
                     }
                     target="_blank"
                     rel="noreferrer"

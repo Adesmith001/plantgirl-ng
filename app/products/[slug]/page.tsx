@@ -2,7 +2,7 @@ import { ArrowLeft } from "lucide-react";
 import { ProductImage } from "@/components/product-image";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { products, money, canOrder } from "@/lib/catalogue";
+import { products, money } from "@/lib/catalogue";
 import { AddButton, ProductCard } from "@/components/product-card";
 export function generateStaticParams() {
   return products.filter((p) => p.published).map((p) => ({ slug: p.slug }));
@@ -48,24 +48,23 @@ export default async function Page({
           <ProductImage product={p} priority />
         </div>
         <div>
-          <span className="eyebrow">{p.category} · SAMPLE PRODUCT</span>
+          <span className="eyebrow">{p.category}</span>
           <h1>{p.name}</h1>
           <p>
             {p.brand} · {p.size}
           </p>
           <h2>{p.price == null ? "Price on enquiry" : money(p.price)}</h2>
-          <p>{p.description}</p>
+          {p.description && <p>{p.description}</p>}
           <div className="actions product-purchase-actions">
             <AddButton product={p} chooseQuantity />
           </div>
-          <p className="fine">
-            {canOrder(p)
-              ? "Final price and availability are confirmed directly."
-              : "Display-only listing. This product cannot be included in WhatsApp checkout."}
-          </p>
-          <hr />
-          <h3>Good to know</h3>
-          <p>{p.warnings}</p>
+          {p.warnings && (
+            <>
+              <hr />
+              <h3>Good to know</h3>
+              <p>{p.warnings}</p>
+            </>
+          )}
         </div>
       </div>
       <h2>You may also like</h2>
