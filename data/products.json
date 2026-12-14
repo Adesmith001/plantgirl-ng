@@ -217,7 +217,9 @@
     "group": "Herbs",
     "price": 6000,
     "size": "100g",
-    "images": [],
+    "images": [
+      "/images/products/green-tea-leaf.png"
+    ],
     "description": "Whole green tea leaves for brewing a light, grassy infusion at home.",
     "warnings": "",
     "featured": false,
@@ -234,7 +236,9 @@
     "group": "Herbs",
     "price": 5000,
     "size": "100g",
-    "images": [],
+    "images": [
+      "/images/products/moringa-leaf-tea.png"
+    ],
     "description": "Dried moringa leaves for steeping or adding to your own herbal preparations.",
     "warnings": "",
     "featured": false,
@@ -251,7 +255,9 @@
     "group": "Herbs",
     "price": 6000,
     "size": "100g",
-    "images": [],
+    "images": [
+      "/images/products/Chamomile-Buds.png"
+    ],
     "description": "Dried chamomile flowers for a delicate, floral infusion, especially suited to evenings.",
     "warnings": "",
     "featured": false,
@@ -268,7 +274,9 @@
     "group": "Herbs",
     "price": 6000,
     "size": "100g",
-    "images": [],
+    "images": [
+      "/images/products/Lavender-tea.png"
+    ],
     "description": "Fragrant dried lavender for sachets, potpourri or carefully measured herbal preparations.",
     "warnings": "",
     "featured": false,
@@ -285,7 +293,9 @@
     "group": "Herbs",
     "price": 8000,
     "size": "100g",
-    "images": [],
+    "images": [
+      "/images/products/Mullein.png"
+    ],
     "description": "Dried mullein leaves, commonly prepared as a loose herbal infusion.",
     "warnings": "",
     "featured": false,
@@ -302,7 +312,9 @@
     "group": "Herbs",
     "price": 6000,
     "size": "100g",
-    "images": [],
+    "images": [
+      "/images/products/spearmint-leaf.png"
+    ],
     "description": "Dried spearmint leaves for a fresh, minty tea or to add aroma to a blend.",
     "warnings": "",
     "featured": false,
@@ -338,7 +350,9 @@
     "group": "Seeds",
     "price": 3500,
     "size": "100g",
-    "images": [],
+    "images": [
+      "/images/products/fennel-seed.png"
+    ],
     "description": "Aromatic fennel seeds with a gently sweet, anise-like flavour for cooking or infusion.",
     "warnings": "",
     "featured": false,
@@ -431,7 +445,9 @@
     "group": "Essential oils",
     "price": 3500,
     "size": "10ml",
-    "images": [],
+    "images": [
+      "/images/products/Sweet-Orange-Oil.png"
+    ],
     "description": "A bright, sweet citrus-scented oil for diluted aromatherapy use.",
     "warnings": "",
     "featured": false,
@@ -467,7 +483,9 @@
     "group": "Essential oils",
     "price": 3500,
     "size": "10ml",
-    "images": [],
+    "images": [
+      "/images/products/mandarin-Oil.png"
+    ],
     "description": "A gentle, sweet citrus-scented oil for diluted aromatherapy use.",
     "warnings": "",
     "featured": false,
@@ -522,7 +540,9 @@
     "group": "Essential oils",
     "price": 3500,
     "size": "10ml",
-    "images": [],
+    "images": [
+      "/images/products/Ylang-Ylang-Oil.png"
+    ],
     "description": "A rich, sweet floral-scented oil for diluted aromatherapy use.",
     "warnings": "",
     "featured": false,
@@ -539,7 +559,9 @@
     "group": "Essential oils",
     "price": 3500,
     "size": "10ml",
-    "images": [],
+    "images": [
+      "/images/products/Vanilla-Oil.png"
+    ],
     "description": "A warm, sweet vanilla-scented oil for diluted aromatherapy use.",
     "warnings": "",
     "featured": false,
@@ -742,6 +764,101 @@
       "/images/products/stevia-powder.jpg"
     ],
     "description": "Finely ground stevia leaf powder, a plant-based sweetener for drinks and recipes.",
+    "warnings": "",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "PG-TEA-13",
+    "slug": "black-tea",
+    "name": "Black tea",
+    "brand": "PLANTGIRLNG",
+    "category": "Teas",
+    "group": "Teas",
+    "price": null,
+    "size": "",
+    "images": [
+      "/images/products/Black-Tea.png"
+    ],
+    "description": "Black tea for brewing a full-bodied cup.",
+    "warnings": "",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "PG-TEA-14",
+    "slug": "peppermint-tea",
+    "name": "Peppermint tea",
+    "brand": "PLANTGIRLNG",
+    "category": "Teas",
+    "group": "Teas",
+    "price": null,
+    "size": "",
+    "images": [
+      "/images/products/Peppermint-Tea.png"
+    ],
+    "description": "Peppermint leaves for a fresh, minty herbal infusion.",
+    "warnings": "",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "PG-HERB-08",
+    "slug": "mugwort-leaf",
+    "name": "Mugwort leaf",
+    "brand": "PLANTGIRLNG",
+    "category": "Herbs",
+    "group": "Herbs",
+    "price": null,
+    "size": "",
+    "images": [
+      "/images/products/Mugwort-Leaf.png"
+    ],
+    "description": "Dried mugwort leaf for herbal preparations.",
+    "warnings": "",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "PG-HERB-09",
+    "slug": "rose-petals",
+    "name": "Rose petals",
+    "brand": "PLANTGIRLNG",
+    "category": "Herbs",
+    "group": "Herbs",
+    "price": null,
+    "size": "",
+    "images": [
+      "/images/products/Rose-Petals.png"
+    ],
+    "description": "Dried rose petals for infusions and other herbal preparations.",
+    "warnings": "",
+    "featured": false,
+    "published": true,
+    "classification": "retail",
+    "whatsappEligible": true
+  },
+  {
+    "id": "PG-OIL-14",
+    "slug": "cedarwood-essential-oil",
+    "name": "Cedarwood essential oil",
+    "brand": "PLANTGIRLNG",
+    "category": "Essential oils",
+    "group": "Essential oils",
+    "price": null,
+    "size": "",
+    "images": [
+      "/images/products/Cedarwood-Oil.png"
+    ],
+    "description": "Cedarwood-scented essential oil for diluted aromatherapy use.",
     "warnings": "",
     "featured": false,
     "published": true,
