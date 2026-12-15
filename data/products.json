@@ -351,7 +351,7 @@
     "price": 3500,
     "size": "100g",
     "images": [
-      "/images/products/fennel-seed.png"
+      "/images/products/fennel-seed-v2.png"
     ],
     "description": "Aromatic fennel seeds with a gently sweet, anise-like flavour for cooking or infusion.",
     "warnings": "",
@@ -370,7 +370,7 @@
     "price": 3000,
     "size": "100g",
     "images": [
-      "/images/products/flax-seed.png"
+      "/images/products/flax-seed-v2.png"
     ],
     "description": "Mild, nutty flax seeds to stir into cereal, baking or smoothies.",
     "warnings": "",
@@ -389,7 +389,7 @@
     "price": 2000,
     "size": "100g",
     "images": [
-      "/images/products/fenugreek-seeds.png"
+      "/images/products/fenugreek-seeds-v2.png"
     ],
     "description": "Distinctive fenugreek seeds with a warm, slightly bitter flavour for cooking or steeping.",
     "warnings": "",
