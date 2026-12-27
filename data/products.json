@@ -218,7 +218,7 @@
     "price": 6000,
     "size": "100g",
     "images": [
-      "/images/products/green-tea-leaf.png"
+      "/images/products/green-tea-leaf-v2.png"
     ],
     "description": "Whole green tea leaves for brewing a light, grassy infusion at home.",
     "warnings": "",
@@ -237,7 +237,7 @@
     "price": 5000,
     "size": "100g",
     "images": [
-      "/images/products/moringa-leaf-tea.png"
+      "/images/products/moringa-leaf-v2.png"
     ],
     "description": "Dried moringa leaves for steeping or adding to your own herbal preparations.",
     "warnings": "",
@@ -256,7 +256,7 @@
     "price": 6000,
     "size": "100g",
     "images": [
-      "/images/products/Chamomile-Buds.png"
+      "/images/products/chamomile-v2.png"
     ],
     "description": "Dried chamomile flowers for a delicate, floral infusion, especially suited to evenings.",
     "warnings": "",
@@ -275,7 +275,7 @@
     "price": 6000,
     "size": "100g",
     "images": [
-      "/images/products/Lavender-tea.png"
+      "/images/products/lavender-v2.png"
     ],
     "description": "Fragrant dried lavender for sachets, potpourri or carefully measured herbal preparations.",
     "warnings": "",
@@ -294,7 +294,7 @@
     "price": 8000,
     "size": "100g",
     "images": [
-      "/images/products/Mullein.png"
+      "/images/products/mullein-leaf-v2.png"
     ],
     "description": "Dried mullein leaves, commonly prepared as a loose herbal infusion.",
     "warnings": "",
@@ -313,7 +313,7 @@
     "price": 6000,
     "size": "100g",
     "images": [
-      "/images/products/spearmint-leaf.png"
+      "/images/products/spearmint-leaf-v2.png"
     ],
     "description": "Dried spearmint leaves for a fresh, minty tea or to add aroma to a blend.",
     "warnings": "",
@@ -818,7 +818,7 @@
     "price": null,
     "size": "",
     "images": [
-      "/images/products/Mugwort-Leaf.png"
+      "/images/products/mugwort-leaf-v2.png"
     ],
     "description": "Dried mugwort leaf for herbal preparations.",
     "warnings": "",
@@ -837,7 +837,7 @@
     "price": null,
     "size": "",
     "images": [
-      "/images/products/Rose-Petals.png"
+      "/images/products/rose-petals-v2.png"
     ],
     "description": "Dried rose petals for infusions and other herbal preparations.",
     "warnings": "",
